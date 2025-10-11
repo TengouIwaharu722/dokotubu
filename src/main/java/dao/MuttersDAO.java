@@ -11,7 +11,8 @@ import java.util.List;
 import model.Mutter;
 
 public class MuttersDAO {
-	final static String JDBC_URL = "jdbc:h2:file:C:/Desktop/H2DB/dokotubu";
+	//final static String JDBC_URL = "jdbc:h2:file:C:/Desktop/H2DB/dokotubu";
+	final static String JDBC_URL = "jdbc:h2:file:C:/Users/uedak/Desktop/H2/data/dokotubu";
 	final static String DB_USER = "sa";
 	final static String DB_PASS = "";
 
