@@ -11,9 +11,9 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
-import model.GetMutterListLogic;
+import bo.GetMutterListLogic;
+import bo.PostMutterLogic;
 import model.Mutter;
-import model.PostMutterLogic;
 import model.User;
 
 /**

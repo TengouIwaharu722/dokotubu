@@ -1,8 +1,9 @@
-package model;
+package bo;
 
 import java.util.List;
 
 import dao.MuttersDAO;
+import model.Mutter;
 
 /**
  * データベースから全データ取得
