@@ -13,12 +13,14 @@ import jakarta.servlet.http.HttpSession;
 
 import bo.GetMutterListLogic;
 import bo.PostMutterLogic;
+import lombok.extern.slf4j.Slf4j;
 import model.Mutter;
 import model.User;
 
 /**
  * Servlet implementation class Main
  */
+@Slf4j
 @WebServlet("/Main")
 public class Main extends HttpServlet {
 	private static final long serialVersionUID = 1L;
@@ -36,11 +38,16 @@ public class Main extends HttpServlet {
 		HttpSession session = request.getSession();
 		User loginUser = (User) session.getAttribute("loginUser");
 
+		log.debug("テスト１");
+
+		log.info("テスト２");
+		log.error("テスト３");
+		
 		if (loginUser == null) { // ログインしていない場合
 			// リダイレクト
 			response.sendRedirect("/docoTsubu/");
 		} else { // ログイン済みの場合
-			// フォワード
+			// フォワード			
 			RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/jsp/main.jsp");
 			dispatcher.forward(request, response);
 		}
