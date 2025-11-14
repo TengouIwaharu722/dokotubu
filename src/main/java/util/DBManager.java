@@ -11,7 +11,7 @@ import com.zaxxer.hikari.HikariDataSource;
  */
 public class DBManager {
 
-	// 学校
+	// 学校jsp
 	final static String JDBC_URL = "jdbc:h2:file:C:/Desktop/H2DB/dokotubu";
 	// 自宅
 	// final static String JDBC_URL ="jdbc:h2:file:C:/Users/uedak/Desktop/H2/data/dokotubu";

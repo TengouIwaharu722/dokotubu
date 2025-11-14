@@ -2,6 +2,9 @@ package model;
 
 import java.io.Serializable;
 
+/**
+ * つぶやき内容（ID/名前/内容）
+ */
 public class Mutter implements Serializable{
 	
 	/**ID*/
